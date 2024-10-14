@@ -1,0 +1,12 @@
+[lib]
+
+name = "hello_world"
+
+crate-type = ["cdylib","lib"]
+
+[package]
+name = "coinflip"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
