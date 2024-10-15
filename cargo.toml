@@ -1,6 +1,6 @@
 [lib]
 
-name = "hello_world"
+name = "Cops_vs_Gangsters"
 
 crate-type = ["cdylib","lib"]
 
