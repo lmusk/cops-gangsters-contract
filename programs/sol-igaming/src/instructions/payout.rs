@@ -9,7 +9,7 @@ pub fn payout_handler(ctx: Context<Bet>, round_id: u64, token_amount: u64) -> Re
     }
 
     msg!(
-        "Instruction Place bet {}, {}, {}",
+        "Instruction Payout {}, {}, {}",
         ctx.accounts.player.key(),
         round_id,
         token_amount
@@ -26,7 +26,7 @@ pub fn payout_handler(ctx: Context<Bet>, round_id: u64, token_amount: u64) -> Re
     token::transfer(cpi_ctx, token_amount)?;
 
     msg!(
-        "PlaceBet: round_id={}, player={}, token_amount={}, timestamp={}",
+        "Payout: round_id={}, player={}, token_amount={}, timestamp={}",
         round_id,
         ctx.accounts.token_for_player.owner,
         token_amount,
