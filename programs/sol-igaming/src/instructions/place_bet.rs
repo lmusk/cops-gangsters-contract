@@ -1,24 +1,18 @@
 use anchor_lang::prelude::*;
 use anchor_spl::token::{self, Transfer};
 
-use crate::state::{
-    error::ErrorCode,
-    bet::Bet,
-};
+use crate::state::{bet::Bet, error::ErrorCode};
 
-pub fn place_bet_handler(
-    ctx: Context<Bet>,
-    round_id: u64,
-    token_amount: u64,
-) -> Result<()> {
-
+pub fn place_bet_handler(ctx: Context<Bet>, round_id: u64, token_amount: u64) -> Result<()> {
     if token_amount == 0 {
         return err!(ErrorCode::ZeroTradingTokens);
     }
 
     msg!(
         "Instruction Place bet {}, {}, {}",
-        ctx.accounts.player.key(), round_id, token_amount
+        ctx.accounts.player.key(),
+        round_id,
+        token_amount
     );
 
     let cpi_accounts = Transfer {

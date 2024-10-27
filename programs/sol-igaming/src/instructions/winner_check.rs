@@ -1,10 +1,6 @@
 use anchor_lang::prelude::*;
 
-pub fn winner_handler(
-    ctx: Context<Winner>,
-    round_id: u64
-) -> Result<()> {
-
+pub fn winner_handler(ctx: Context<Winner>, round_id: u64) -> Result<()> {
     let blockhash = ctx.accounts.clock.unix_timestamp;
     let result = (blockhash.to_be_bytes()[0] % 2) as u8;
 
