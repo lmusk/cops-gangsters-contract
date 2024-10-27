@@ -1,4 +1,8 @@
 use anchor_lang::prelude::*;
+use anchor_spl::token::{
+    self, 
+    Transfer
+};
 
 #[derive(Accounts)]
 pub struct Bet<'info> {

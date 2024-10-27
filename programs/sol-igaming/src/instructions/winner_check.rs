@@ -1,7 +1,4 @@
 use anchor_lang::prelude::*;
-use anchor_spl::token::{self, Transfer};
-
-use crate::state::error::ErrorCode;
 
 pub fn winner_handler(
     ctx: Context<Winner>,
@@ -14,7 +11,7 @@ pub fn winner_handler(
     msg!(
         "CheckWinner: round_id={}, winner={}, timestamp={}",
         round_id,
-        winner,
+        result,
         Clock::get()?.unix_timestamp
     );
 
