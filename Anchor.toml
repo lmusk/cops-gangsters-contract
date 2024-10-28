@@ -6,11 +6,11 @@ seeds = false
 skip-lint = false
 
 [programs.localnet]
-sol_gaming = "54eqc8M6i4ChM8hrG1ifVdLAuMjVicUHWAAhkGfhKuXp"
+sol_gaming = "5u7k6QAo1CmiZ8sg1bKx9hYunW6SEb59xKtkabfXUWN9"
 [programs.devnet]
-sol_gaming = "54eqc8M6i4ChM8hrG1ifVdLAuMjVicUHWAAhkGfhKuXp"
+sol_gaming = "5u7k6QAo1CmiZ8sg1bKx9hYunW6SEb59xKtkabfXUWN9"
 [programs.mainnet]
-sol_gaming = "54eqc8M6i4ChM8hrG1ifVdLAuMjVicUHWAAhkGfhKuXp"
+sol_gaming = "5u7k6QAo1CmiZ8sg1bKx9hYunW6SEb59xKtkabfXUWN9"
 
 [registry]
 url = "https://api.apr.dev"

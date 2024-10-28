@@ -6,7 +6,7 @@ edition = "2021"
 
 [lib]
 crate-type = ["cdylib", "lib"]
-name = "bio_bridge"
+name = "sol_gaming"
 
 [features]
 no-entrypoint = []

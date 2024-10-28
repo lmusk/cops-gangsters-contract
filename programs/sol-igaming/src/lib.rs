@@ -6,7 +6,7 @@ pub mod state;
 pub use instructions::*;
 pub use state::*;
 
-declare_id!("54eqc8M6i4ChM8hrG1ifVdLAuMjVicUHWAAhkGfhKuXp");
+declare_id!("5u7k6QAo1CmiZ8sg1bKx9hYunW6SEb59xKtkabfXUWN9");
 
 #[program]
 pub mod sol_gaming {
